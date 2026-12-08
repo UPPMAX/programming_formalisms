@@ -12,7 +12,7 @@ This course is taught twice a year.
 
 ???- question "For teachers"
 
-    - Jan 15th 2026: we have the learning outcomes of all our sessions ready,
+    - Jan 15th 2027: we have the learning outcomes of all our sessions ready,
       so that we can see how our sessions should be ordered
     - Feb 28th 2027: draft of course material,
       so we can see how our sessions play together
