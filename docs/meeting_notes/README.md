@@ -9,6 +9,10 @@ tags:
 
 The public meeting notes.
 
+These are just notes. They serve as a reminder of the decisions taken by
+teachers, but have no formal power. [Contact us](../contact_us.md)
+if you have a question.
+
 There is [a GitHub repository for private notes](https://github.com/programming-formalisms/teachers).
 
 <!-- Putting the links between less-then and greater-than signs does not work here :-/ -->
