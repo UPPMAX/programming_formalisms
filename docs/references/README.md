@@ -629,8 +629,7 @@ This page lists and sometimes summarizes the references used in this course.
     I removed the conclusion to `[Sravani et al., 2023]` (`[117]` in the paper)
     as that paper does not supply these numbers at all.
 
-    I used
-    [the Doc2Lang image to table converter](https://doc2lang.com/image-to-table)
+    I used the, now removed, Doc2Lang image to table converter,
     to convert the image to a table.
 
 - `[PEP 8]` Van Rossum, Guido, Barry Warsaw, and Nick Coghlan.
