@@ -19,14 +19,14 @@
 
     We look forward to see you on:
 
-    Monday 2026-11-23 9:00 (sharp!) (CET/Stockholm time)
+    Monday May 10th 2027 9:00 (sharp!) (CET/Stockholm time)
 
     To be able to follow the course, please check if you have fulfilled all
     the prerequisites listed at
     <https://uppmax.github.io/programming_formalisms/prereqs/>.
     It is likely you do.
 
-    The Zoom links will be sent 1 day before the course starts.
+    You will receive a more detailed email one week before the course starts.
 
     Never hesitate to contact us at **`[Email here]`**.
 
