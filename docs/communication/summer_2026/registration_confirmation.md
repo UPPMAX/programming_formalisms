@@ -14,7 +14,7 @@
     Your registration has been received
     and is hereby confirmed.
 
-    In this online 5-day course you will learn 
+    In this online 5-day course you will learn
     how to develop beter software together.
 
     We look forward to see you on:
