@@ -41,7 +41,6 @@ jobs:
           rm -rf docs/sessions/unused
           rm -rf docs/shared_documents
           rm -rf docs/sessions/development_design
-          rm docs/sessions/project_start/analysis_design/README.md
 
       # Fix an example of a Markdown header 1
       - name: Fix Markdown example

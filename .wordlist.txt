@@ -1783,6 +1783,8 @@ GW
 Modularize
 Recommendatation
 CHANGELOG
+Changelog
+changelog
 Recommendatation
 subfolder
 uncomment

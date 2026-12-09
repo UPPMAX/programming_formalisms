@@ -9,6 +9,6 @@ Filename                                    |Descriptions
 [`.wordlist.txt`](.wordlist.txt)            | Whitelisted words for the spell checker, use `pyspelling -c .spellcheck.yml` to do spellcheck locally
 [`.markdownlint.jsonc`](.markdownlint.json) | Configuration of the markdown linter, use `markdownlint "**/*.md"` to do markdown linting locally. The name of this file is a default name.
 [`.markdownlintignore`](.markdownlintignore)| Files ignored by the markdown linter, use `markdownlint "**/*.md"` to do markdown linting locally. The name of this file is a default name.
-[`mkdocs.yaml`](mkdocs.yaml)                | Configuration of the website, which is built by [Zensical](https://zensical.org). Use `zensical serve` to view the website locally
+[`zensical.toml`](zensical.toml)            | Configuration of the website, which is built by [Zensical](https://zensical.org). Use `zensical serve` to view the website locally
 
 <!-- markdownlint-enable MD013 -->
