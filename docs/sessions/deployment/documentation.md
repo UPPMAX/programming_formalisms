@@ -176,7 +176,7 @@ tags:
     1. items are numbered automatically
 
     There is more:
-    ![images](link to file),
+    ![images](../tdd/python_icon_26x32.png),
     [links](documentation.md#markdown)
     
     A|B|C

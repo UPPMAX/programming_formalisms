@@ -95,7 +95,7 @@ The three laws of TDD ensure each cycle is short `[Martin, 2007]`:
 ## Live demo
 
 Give a live demo here, as suggested at
-[a Retrospect of this day](../../shared_documents/2025_autumn/20251024.md).
+[a Retrospect of this day](../../../shared_documents/2025_autumn/20251024.md).
 
 ## 3. Features of TDD
 
@@ -266,7 +266,7 @@ writing R, how annoying this may feel).
   'Programming Formalisms, session TDD, exercise 1: `is_zero`'](https://youtu.be/B9oyvaz-HNU)
   until you understand the thought process of TDD
 - If you want to know more about `assert`, you can peek at
-  [the session about 'assert'](../assert/README.md)
+  [the session about 'assert'](../../assert/README.md)
 - Develop the function `is_zero` (see specifications below)
   yourself, using TDD
   To prove you've done so in an exemplary way,
@@ -484,12 +484,12 @@ Develop a function called `is_prime`.
 ## 5.5. (Optional) Exercise 5: your favorite function
 
 Develop your favorite function using TDD.
-Or use [some suggested functions here](../../misc/functions.md).
+Or use [some suggested functions here](../../../misc/functions.md).
 
 ## 5.6. (Optional) Exercise 6: the research project
 
 For our research project, we have already written some tests
-in [the session about `assert`](../assert/README.md).
+in [the session about `assert`](../../assert/README.md).
 
 We have written the tests for the package:
 
@@ -551,7 +551,7 @@ TDD 3: TDD bottom line       |  4 mins | [Python](https://youtu.be/633qwj2DUNc)
 Solution `is_prime`          |  9 mins | [Python](https://youtu.be/qVtHieuwM1M)
 .                            |       . | [R](https://youtu.be/JtM_YSrbiek?si=KgumBG-S0e_3daUU)
 
-## [References](../../references/README.md)
+## [References](../../../references/README.md)
 
 - `[Alkaoud and Walcott, 2018]` Alkaoud, Hessah, and Kristen R. Walcott.
   "Quality metrics of test suites in test-driven designed applications."

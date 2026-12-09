@@ -42,7 +42,7 @@ jobs:
           rm -rf docs/unused
 
       - name: build website
-        run: zensical build --clean
+        run: zensical build --clean --strict
 
       - uses: actions/configure-pages@v5
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
