@@ -757,7 +757,7 @@ This page lists and sometimes summarizes the references used in this course.
     29 |Enforce Fairness and Privacy
 
     I used
-    [the Doc2Lang image to table converter](https://doc2lang.com/image-to-table)
+    the Doc2Lang image to table converter (no longer online)
     to convert the image to a table
 
 - `[Soderberg et al., 2021]` Soderberg, Courtney K., et al.
