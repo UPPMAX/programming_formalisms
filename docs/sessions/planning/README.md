@@ -30,10 +30,6 @@ as it determines what 'success' means.
 The requirements phase is consistently ranked as the most important stage of the software development lifecycle, because it establishes the contract between users and developers and determines whether every later phase succeeds or fails
 
 
-
-
-
-
 ## References
 
 - `[Chakraborty et al., 2012]` Chakraborty, A., Baowaly, M. K., Arefin, A., & Bahar, A. N. (2012). The Role of Requirement Engineering in Software Development Life Cycle.
