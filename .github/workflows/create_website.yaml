@@ -1,7 +1,9 @@
 # Create a website using Zensical, see https://zensical.org
 #
 # Builds the website on every push and pull request,
-# and deploys it to the 'gh-pages' branch on a push to 'main'.
+# and deploys it to GitHub Pages (using GitHub Actions) on a push to 'main'.
+#
+# In 'Settings | Pages', 'Source' must be set to 'GitHub Actions'.
 name: Create website
 
 on:
@@ -17,17 +19,23 @@ on:
       - 'mkdocs.yaml'
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
-      - run: pip install zensical ghp-import
+      - run: pip install zensical
 
       - name: remove unused folders and files
         run: |
@@ -36,6 +44,21 @@ jobs:
       - name: build website
         run: zensical build --clean
 
-      - name: deploy website to gh-pages branch
+      - uses: actions/configure-pages@v5
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: ghp-import --no-jekyll --push --force site
+
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
