@@ -11,12 +11,12 @@ on:
     paths:
       - .github/workflows/create_website.yaml
       - 'docs/**'
-      - 'mkdocs.yaml'
+      - 'zensical.toml'
   pull_request:
     paths:
       - .github/workflows/create_website.yaml
       - 'docs/**'
-      - 'mkdocs.yaml'
+      - 'zensical.toml'
 
 permissions:
   contents: read
