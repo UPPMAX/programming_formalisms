@@ -1226,6 +1226,7 @@ MediaWiki
 
 NotABug
 MkDocs
+Zensical
 MPL
 middleware
 nd

@@ -1,4 +1,7 @@
-# Create an MkDocs website
+# Create a website using Zensical, see https://zensical.org
+#
+# Builds the website on every push and pull request,
+# and deploys it to the 'gh-pages' branch on a push to 'main'.
 name: Create website
 
 on:
@@ -13,6 +16,9 @@ on:
       - 'docs/**'
       - 'mkdocs.yaml'
 
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -21,13 +27,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
-      - run: sudo apt install graphviz
-      - run: pip install mkdocs-material
-      - run: pip install mkdocs-graphviz 
-      - run: pip install mkdocs-exclude 
+      - run: pip install zensical ghp-import
 
       - name: remove unused folders and files
         run: |
           rm -rf docs/unused
 
-      - run: mkdocs gh-deploy --force
+      - name: build website
+        run: zensical build --clean
+
+      - name: deploy website to gh-pages branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: ghp-import --no-jekyll --push --force site
