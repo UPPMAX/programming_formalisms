@@ -170,6 +170,23 @@ git config --global core.editor "code --wait"
 
 You already have.
 
+## How do I know that I know the basics of Git?
+
+You know enough basic Git, if you can,
+from the command line and working on a single branch:
+
+- clone a repository, using `git clone`
+- add your changes, using `git add`
+- commit your changes, using `git commit`
+- push your commits, using `git push`
+- pull the latest changes, using `git pull`
+
+We do teach working with multiple branches during the course.
+
+If you do not know enough Git,
+[the 'Git' courses listed below](#courses)
+will teach you this.
+
 ## How do I get a GitHub account?
 
 Go to [the GitHub homepage](https://github.com/).

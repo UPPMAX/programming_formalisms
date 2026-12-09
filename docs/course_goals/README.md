@@ -11,8 +11,8 @@ tags:
     - Add theory to bolster already present practical skills
 
 The goal of the course is
-to give scientists with some experience in programming and scripting
-an understanding of formal principles of software development.
+that scientists with some experience in programming and scripting
+apply formal principles of software development.
 
 Only what is used by the student project is course content,
 with alternatives relevant to academics provided in lecture
