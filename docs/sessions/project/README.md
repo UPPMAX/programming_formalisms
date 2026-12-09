@@ -7,7 +7,7 @@ tags:
 
 In this course, we work together on a project:
 
-**[The Programming Formalisms Summer 2026 learners' project](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026)**.
+**[The Programming Formalisms Summer 2027 learners' project](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027)**.
 
 ???- question "What is the goal of working on a project?"
 
