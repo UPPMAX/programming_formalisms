@@ -16,6 +16,8 @@
 
     This is a private GitHub repository:
     log in to GitHub and accept our GitHub invitation to see it.
+    No invitation yet? Request access at
+    <https://github.com/UPPMAX/programming_formalisms/issues/228>.
 
     Never hesitate to contact us at **`[Email here]`**.
 

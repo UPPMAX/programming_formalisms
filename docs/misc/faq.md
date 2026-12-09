@@ -369,8 +369,12 @@ The link to the course's Zoom room is in
 To see it, you need to:
 
 - [have a GitHub account](#how-do-i-get-a-github-account)
+- request access, by writing a comment at
+  [this GitHub issue](https://github.com/UPPMAX/programming_formalisms/issues/228)
+- accept our GitHub invitation to that repository.
+  You will get the invitation by email and in your
+  [GitHub notifications](https://github.com/notifications)
 - be logged in to GitHub
-- have accepted our GitHub invitation to that repository
 
 ???- question "Why is the Zoom link in a private GitHub repository?"
 
@@ -382,7 +386,9 @@ To see it, you need to:
 
 ???- question "I cannot see the Zoom link. What do I do?"
 
-    Send us your GitHub username, so that we can invite you.
+    Did you request access at [this GitHub issue](https://github.com/UPPMAX/programming_formalisms/issues/228)?
+    If yes, did you accept our GitHub invitation?
+    If you did both, [contact us](../contact_us.md).
 
 ## Do I really need a good Zoom setup?
 

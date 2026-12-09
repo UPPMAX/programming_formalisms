@@ -27,8 +27,8 @@
     It is likely you do.
 
     The link to the course's Zoom room will be in a private GitHub repository.
-    To get access to it, please reply to this email with
-    your GitHub username.
+    To get access to it, write a comment at
+    <https://github.com/UPPMAX/programming_formalisms/issues/228>.
 
     You will receive a more detailed email one week before the course starts.
 

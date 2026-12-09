@@ -21,7 +21,8 @@
     To see it, you need a GitHub account (one of the prerequisites)
     and have accepted our GitHub invitation to this repository.
     If you have not received an invitation yet,
-    please reply to this email with your GitHub username.
+    request access by writing a comment at
+    <https://github.com/UPPMAX/programming_formalisms/issues/228>.
 
     Never hesitate to contact us at **[Email]**.
 
