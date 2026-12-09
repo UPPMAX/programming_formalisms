@@ -12,20 +12,17 @@ tags:
 
 The goal of the course is
 to give scientists with some experience in programming and scripting
-[an understanding of formal principles of software development](https://github.com/UPPMAX/programming_formalisms/issues/54).
+an understanding of formal principles of software development.
 
 Only what is used by the student project is course content,
 with alternatives relevant to academics provided in lecture
 (or extra material) to what we do.
 As we need discuss alternatives besides the course content, by definition,
-all exercises cannot be part of the project
-([#43](https://github.com/UPPMAX/programming_formalisms/issues/43)).
+all exercises cannot be part of the project.
 Whenever we give some advice,
-we will try to supply a references to the literature
-([#57](https://github.com/UPPMAX/programming_formalisms/issues/57)).
+we will try to supply a references to the literature.
 You can always give anonymous feedback at any time
-[at the course 'Feedback' page](../misc/feedback.md)
-([#75](https://github.com/UPPMAX/programming_formalisms/issues/75)).
+[at the course 'Feedback' page](../misc/feedback.md).
 
 Teach evidence-based or expert-recommended best practices on how to:
 
