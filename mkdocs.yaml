@@ -53,6 +53,7 @@ nav:
     - Create structs: sessions/project/create_structs.md
     - Dream design: sessions/project/dream_design.md
   - Misc:
+    - Changelog: changelog.md
     - Communication: communication/README.md
     - Contact us: contact_us.md
     - Data: data/README.md
