@@ -214,7 +214,7 @@ graph LR
 !!! info "Well formed requirements"
 
     Lets look at the examples for the Learners project and analyze if they
-    conform to a well formed requirement, these [requirements](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/blob/main/docs/requirements.md). 
+    conform to a well formed requirement, these [requirements](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/blob/main/docs/requirements.md). 
     
     The Goal of this exercise is to read through the page and learn what a wellformed requirment is, then look through and discuss the requirments. 
     

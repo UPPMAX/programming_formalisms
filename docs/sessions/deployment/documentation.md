@@ -322,7 +322,7 @@ We covered this in [Social coding](../social_coding/README.md)
 
 - We can click on the license and a image will also show up!
 
-    - [LICENSE](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/blob/main/LICENSE)
+    - [LICENSE](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/blob/main/LICENSE)
 
     ???- question "How does that look like?"
 
@@ -422,7 +422,7 @@ We covered this in [Social coding](../social_coding/README.md)
     - Include the section "**About**" which should give some background of what the program does.
 
     - When done, make pull request to main
-    - Also add a Description/Punchline in the upper right corner at [Project repo first page](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/tree/main) in the About section (The "setting wheel")
+    - Also add a Description/Punchline in the upper right corner at [Project repo first page](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/tree/main) in the About section (The "setting wheel")
 
 ### Group 3: Formulate a "Getting started" section
 
@@ -435,7 +435,6 @@ We covered this in [Social coding](../social_coding/README.md)
     - Include the section '**Getting started**'
 
     - When done, make pull request to main
-formalisms/programming_formalisms_project_summer_2026/tree/main) in the About section (The "setting wheel")
 
 ### Group 4: Formulate "Sharing sections"
 
@@ -494,7 +493,7 @@ formalisms/programming_formalisms_project_summer_2026/tree/main) in the About se
 
 ??? question "Make the Wiki `Home.md´ page"
 
-    - Work in GitHub! <https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/wiki>
+    - Work in GitHub! <https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/wiki>
     - [Start example](https://github.com/UPPMAX/programming_formalisms/wiki)
     - Start with **New page** and call it `Home.md`
     - Choose `md` language
@@ -509,7 +508,7 @@ formalisms/programming_formalisms_project_summer_2026/tree/main) in the About se
 
 ??? question "Make the Wiki `known_problems.md´ page"
 
-    - Work in GitHub! <https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/wiki>
+    - Work in GitHub! <https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/wiki>
     - [Start example](https://github.com/UPPMAX/programming_formalisms/wiki)
     - Start with **New page** and call it `known_problems.md`
     - Choose `md` language

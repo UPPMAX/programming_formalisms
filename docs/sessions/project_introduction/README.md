@@ -49,29 +49,12 @@ to practice software development with.
 
 ## Exercises
 
-## Exercise 1: become member of the course project
-
-Login to GitHub.
-
-???- question "I don't have a GitHub account?"
-
-    It is [a course prerequisite](../../prereqs.md) to have a GitHub
-    account.
-
-    If you forgot, then now is the time to make a (free) GitHub account :+1:
-
-Share your GitHub name [at this issue](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/issues/1)
-
-???- question "What happens then?"
-
-    The teachers will make you a member of the learners' project
-
-## Exercise 2: take a look at the project data
+## Exercise 1: take a look at the project data
 
 In this exercise, we'll take a look at the project data files
 that are the result of research described in `[Bergström and Moberg, 2002]`.
 The data files can be found in
-[the `data` of the learners project](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026/blob/main/data/README.md).
+[the `data` of the learners project](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/blob/main/data/README.md).
 
 Take a look at the file `uppsala_tm_1722-2022.txt`.
 What is the purpose of this file?
@@ -93,7 +76,7 @@ How would you describe the content of these files together?
 
     These files describe the average daily temperature in Uppsala.
 
-## Exercise 3: share your hypothesis to test
+## Exercise 2: share your hypothesis to test
 
 Read [the research project](#the-research-project).
 
@@ -225,7 +208,7 @@ To view the file in its original form, view the file in its raw form.
     
     ![View the raw file](view_raw_file.png)
 
-## (optional) Exercise 4: unwatch the learners project
+## (optional) Exercise 3: unwatch the learners project
 
 When being added to a GitHub repository,
 it is assumed you want to be informed on any event,
@@ -236,7 +219,7 @@ You will receive an email for every such event.
 To prevent this, follow
 [this course material on changing your 'Watch' settings](../watching/README.md).
 
-## (optional) Exercise 5: explore the learners project
+## (optional) Exercise 4: explore the learners project
 
 Explore the learners' project GitHub repository.
 Where can you find the things below?

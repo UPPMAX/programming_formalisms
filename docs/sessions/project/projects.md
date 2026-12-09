@@ -9,7 +9,7 @@ tags:
 
 # Projects
 
-[Summer 2026 learners project GitHub repository](https://github.com/programming-formalisms/programming_formalisms_project_summer_2026)
+[Summer 2027 learners project GitHub repository](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027)
 
 ## Former projects
 
