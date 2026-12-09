@@ -11,18 +11,10 @@ these are added for every course iteration.
 
 ## [Unreleased]
 
-Taught in May 2026. Preparing for the May 2027 course.
+Preparing for the May 2027 course.
 
 ### Added
 
-- Session 'Registered report'
-  ([c95df21](https://github.com/UPPMAX/programming_formalisms/commit/c95df210))
-- Session on integrated development environments (IDEs)
-  ([e797e47](https://github.com/UPPMAX/programming_formalisms/commit/e797e470))
-- Session 'Working with multiple branches'
-  ([1911ac3](https://github.com/UPPMAX/programming_formalisms/commit/1911ac32))
-- Draft on modularity
-  ([a8b1f39](https://github.com/UPPMAX/programming_formalisms/commit/a8b1f390))
 - Emails to learners for summer 2026 and summer 2027
   ([7e2ae27](https://github.com/UPPMAX/programming_formalisms/commit/7e2ae270))
 - Guest teachers and backups in the schedule
@@ -53,10 +45,43 @@ Taught in May 2026. Preparing for the May 2027 course.
   ([4a43067](https://github.com/UPPMAX/programming_formalisms/commit/4a430676))
 - Obsolete session 'Software development process'
   ([6b2136b](https://github.com/UPPMAX/programming_formalisms/commit/6b2136b8))
+
+[Full list of changes](https://github.com/UPPMAX/programming_formalisms/compare/v1.1...main)
+
+## [v1.1] - 2026-05-25
+
+Taught in May 2026.
+Includes the evaluations and reflections of that course.
+
+### Added
+
+- Session 'Registered report'
+  ([c95df21](https://github.com/UPPMAX/programming_formalisms/commit/c95df210))
+- Session on integrated development environments (IDEs)
+  ([e797e47](https://github.com/UPPMAX/programming_formalisms/commit/e797e470))
+- Session 'Working with multiple branches'
+  ([1911ac3](https://github.com/UPPMAX/programming_formalisms/commit/1911ac32))
+- Draft on modularity
+  ([a8b1f39](https://github.com/UPPMAX/programming_formalisms/commit/a8b1f390))
+- Course overview diagram in the wrap-up
+  ([bbcc368](https://github.com/UPPMAX/programming_formalisms/commit/bbcc3682))
+- Evaluations, Retrospects and reflections of the May 2026 course,
+  linked to its lesson plans
+  ([f88e1dd](https://github.com/UPPMAX/programming_formalisms/commit/f88e1dda))
+
+### Changed
+
+- Retrospects are part of the evaluations
+  ([9b80add](https://github.com/UPPMAX/programming_formalisms/commit/9b80add7))
+- Better explanation of learner-centered teaching
+  ([50b3ce5](https://github.com/UPPMAX/programming_formalisms/commit/50b3ce53))
+
+### Removed
+
 - Session 'git startup' is not used anymore
   ([7c3e3e4](https://github.com/UPPMAX/programming_formalisms/commit/7c3e3e48))
 
-[Full list of changes](https://github.com/UPPMAX/programming_formalisms/compare/v1.0.1...main)
+[Full list of changes](https://github.com/UPPMAX/programming_formalisms/compare/v1.0.1...v1.1)
 
 ## [v1.0.1] - 2026-04-29
 
@@ -306,7 +331,8 @@ Development started in October 2022.
 
 [Full list of changes](https://github.com/UPPMAX/programming_formalisms/compare/fb1f8d88...v0.5)
 
-[Unreleased]: https://github.com/UPPMAX/programming_formalisms/compare/v1.0.1...main
+[Unreleased]: https://github.com/UPPMAX/programming_formalisms/compare/v1.1...main
+[v1.1]: https://github.com/UPPMAX/programming_formalisms/releases/tag/v1.1
 [v1.0.1]: https://github.com/UPPMAX/programming_formalisms/releases/tag/v1.0.1
 [v1.0]: https://github.com/UPPMAX/programming_formalisms/releases/tag/v1.0
 [v0.9]: https://github.com/UPPMAX/programming_formalisms/releases/tag/v0.9
