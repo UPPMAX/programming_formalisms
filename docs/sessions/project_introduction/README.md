@@ -33,8 +33,9 @@ We used the most popular code hosting website,
 as is recommended (among others, `[Perez-Riverol et al., 2016]`,
 but there will be many more references during the course).
 
-In the end of the course, we will put our work into a Python
-package, so that everyone can reproduce our results.
+In the end of the course, we will have a Python script
+with clearly defined dependencies,
+so that everyone can reproduce our results.
 
 ## The research project
 

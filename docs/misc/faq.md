@@ -335,7 +335,7 @@ Because it ...
 - is free (as in beer)
 - works on all operating systems
 - has plugins that are easy to install
-  to develop Python code as part of a Python package
+  to develop Python code as part of a Python project
 - has version control built-in
 - has a built-in terminal
 
@@ -347,7 +347,7 @@ However, we may not be able to help you with your IDE problems.
 
 Within your IDE, you will need:
 
-- To develop Python code as part of a Python package
+- To develop Python code as part of a Python project
 - To use Git for version control
 
 ## How do I know I have a good Zoom setup?

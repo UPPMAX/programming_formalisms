@@ -54,7 +54,7 @@ flowchart TD
     social_coding[Social Coding]:::bjorn_node
     development[Development]:::richel_node
     modules[Modulules]:::richel_node
-    package[Package]:::richel_node
+    script[Script with dependencies]:::richel_node
     deployment[Deployment]:::bjorn_node
     documentation[Documentation]:::bjorn_node
     contious_itegration[Continious Integration]:::richel_node
@@ -79,9 +79,9 @@ flowchart TD
     contious_itegration --> deployment
     version_control_1 --> tdd
     tdd --> testing
-    modules <-->  package 
-    package --> deployment
-    package --> documentation
+    modules <-->  script
+    script --> deployment
+    script --> documentation
     reg_rep --> documentation
     requirements --> documentation
     risk_analysis --> documentation

@@ -42,7 +42,7 @@ nav:
     - Big-O: sessions/optimisation/big_o.md
     - Improve run-time speed: sessions/optimisation/improve_runtime_speed.md
   - Deployment:
-    - Implement the project as a package: sessions/package/README.md
+    - (Extra) Implement the project as a package: sessions/package/README.md
     - Social coding: sessions/social_coding/README.md
     - Deploy: sessions/deployment/deploy.md
     - Documentation: sessions/deployment/documentation.md
@@ -135,24 +135,22 @@ markdown_extensions:
   # This plugin does not work anymore
   # - mkdocs_graphviz
 
-plugins:
-  - search # Add search box
-  - exclude: # These files must be excluded when building the website in strict mode
-      glob:
-        - course_goals/2025_bjoern/intro.md
-        - sessions/course_introduction/2025_bjoern/intro.md
-        - sessions/git/spring2024/apply_merge.md
-        - sessions/git/spring2024/apply_branches.md
-        - sessions/lifecycle/2025_bjoern/sdlc.md
-        - sessions/lifecycle/2024_bjoern/sdlc_old.md
-        - sessions/introductions/sdlc_old.md
-        - sessions/merge_conflicts/2025_bjoern/merge.md
-        - sessions/project_start/spring2024/startup.md
-        - sessions/project_introduction/2025_bjoern/configurations.md
-        - sessions/unused/git_startup/README.md
-        - sessions/unused/git_startup/spring2024/startup.md
-        - sessions/unused/sdlc_tools/README.md
-        - sessions/unused/tdd_at_bigger_scale/README.md
+# Files excluded from the build
+exclude_docs: |
+  course_goals/2025_bjoern/intro.md
+  sessions/course_introduction/2025_bjoern/intro.md
+  sessions/git/spring2024/apply_merge.md
+  sessions/git/spring2024/apply_branches.md
+  sessions/lifecycle/2025_bjoern/sdlc.md
+  sessions/lifecycle/2024_bjoern/sdlc_old.md
+  sessions/introductions/sdlc_old.md
+  sessions/merge_conflicts/2025_bjoern/merge.md
+  sessions/project_start/spring2024/startup.md
+  sessions/project_introduction/2025_bjoern/configurations.md
+  sessions/unused/git_startup/README.md
+  sessions/unused/git_startup/spring2024/startup.md
+  sessions/unused/sdlc_tools/README.md
+  sessions/unused/tdd_at_bigger_scale/README.md
 
 extra_javascript:
   - https://cdn.jsdelivr.net/gh/rod2ik/cdn@main/mkdocs/javascripts/massilia-graphviz.js
