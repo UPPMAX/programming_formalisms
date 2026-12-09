@@ -58,8 +58,8 @@ After this, we move to the 'Design' phase.
 
 ## Exercise 1: our first setup
 
-We will make it possible to (after installing our package)
-to run this code (as copied from
+We will make it possible to (after installing our dependencies)
+run this code from our script (as copied from
 [exercise 1 'The ideal program' in the 'Registered report' session](../registered_report/README.md#exercise-1-the-ideal-program)):
 
 ```python
@@ -74,10 +74,10 @@ Do you agree with this setup?
 
 What would be the best next step according to you?
 
-## Exercise 2: a stub package function
+## Exercise 2: a stub function
 
 From this setup, a next step would be to write all the code
-of the `weather` package to make the code above work:
+of the `weather` module to make the code above work:
 
 ```python
 def do_experiment():

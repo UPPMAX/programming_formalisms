@@ -13,4 +13,4 @@ In the course, learners ...
 - have developed software collaboratively
 - have practiced to grow code in a methodological way
 - can conclude when code is Good Enough
-- have released a Python package
+- have released a Python script with its dependencies

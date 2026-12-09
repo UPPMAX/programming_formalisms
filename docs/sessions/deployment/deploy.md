@@ -169,7 +169,6 @@ tags:
 ### Principle using python pip in a virtual environment (``venv``)
 
 - Let's focus here on PyPI!
-    - Remember we made a package this morning!
 - We'll briefly cover the other tools after the exercise.
 
 - We can make other users aware of the dependencies for our Python project.

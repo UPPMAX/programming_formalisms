@@ -108,22 +108,26 @@ that fits perfectly well with the phase of the course.
 
 ## Exercise 1: the ideal program
 
-In this course, we will create a Python package for a research project.
-This package should create all texts, tables and figures needed for
+In this course, we will create a Python script, with its dependencies,
+for a research project.
+This script should create all texts, tables and figures needed for
 publication.
 
-Why would one put code in a package, instead of a script?
+Why would one write a script with dependencies, instead of a package?
 
 ???- question "Answer"
 
-    Because a package is:
+    Because:
 
-    - for users: it is easier to install: when installing a Python packages,
-      the prerequisites are installed with them
-    - for us: we can use the formalized architecture of a Python package,
-      such as modules and testing code
+    - the literature on scientific computing recommends writing
+      good scripts, but does not recommend creating a Python package
+      (see [the references](../../references/README.md))
+    - for users: a script with clearly stated dependencies
+      (e.g. in a `requirements.txt` file) is easy to install and run
+    - for us: we can spend our time on developing the script properly,
+      instead of on making it into a package
 
-What would be your ideal use of this Python package?
+What would be your ideal use of this Python script?
 That is, how would you **ideally** document the Python code
 on how to (re)do the experiment?
 
@@ -138,8 +142,8 @@ on how to (re)do the experiment?
     weather.do_experiment()
     ```
 
-    I use `weather` as the name of the Python package, but any reasonable
-    name will do.
+    I use `weather` as the name of the Python code that our script uses,
+    but any reasonable name will do.
 
     I think this code is ideal, as it is both readable and short.
 

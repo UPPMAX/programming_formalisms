@@ -7,6 +7,13 @@ tags:
 
 # Package
 
+!!! warning "This session is not part of the course anymore"
+
+    The course focuses on developing a script with its dependencies,
+    instead of a package
+    (see [this GitHub issue](https://github.com/UPPMAX/programming_formalisms/issues/225)).
+    This session is kept as extra material.
+
 !!!- info "Learning outcomes"
 
     - Understand how to package a Python project

@@ -491,7 +491,7 @@ Or use [some suggested functions here](../../misc/functions.md).
 For our research project, we have already written some tests
 in [the session about `assert`](../assert/README.md).
 
-We have written the tests for the package:
+We have written the tests for the script:
 
 ```python
 import weather
@@ -501,9 +501,9 @@ assert file_exists("statistics_results.txt")
 ```
 
 However, we will not develop at this level, i.e. the level at which
-we use our package from the outside.
+we use our code from the outside.
 
-Instead, we do these same tests on the inside of the package.
+Instead, we do these same tests on the inside of our code.
 These are the tests written for the `do_experiment` function:
 
 ```python

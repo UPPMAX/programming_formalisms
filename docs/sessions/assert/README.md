@@ -481,7 +481,7 @@ def read_non_empty_file(filename):
         return content
     ```
 
-## 3.5. Exercise 5: making assumptions explicit when using our package
+## 3.5. Exercise 5: making assumptions explicit when using our code
 
 In [the first setup](../development_introduction/README.md#exercise-1-our-first-setup)
 it was suggested that the code below would be good to use our project with:
@@ -507,9 +507,9 @@ You are allowed to use functions that do not exist (yet) or pseudocode.
 
 Do you agree with the given answer? Where do you disagree?
 
-## 3.6. Exercise 6: making assumptions explicit within our package
+## 3.6. Exercise 6: making assumptions explicit within our code
 
-In [the our stub `do_experiment` function](../development_introduction/README.md#exercise-2-a-stub-package-function)
+In [the our stub `do_experiment` function](../development_introduction/README.md#exercise-2-a-stub-function)
 it was suggested that the code below would be a good start:
 
 ```python
