@@ -361,6 +361,29 @@ You have a Zoom good setup, if:
   If not, use a headset.
 
 
+## Where is the link to the Zoom room?
+
+The link to the course's Zoom room is in
+[a private GitHub repository](https://github.com/programming-formalisms/zoom_url).
+
+To see it, you need to:
+
+- [have a GitHub account](#how-do-i-get-a-github-account)
+- be logged in to GitHub
+- have accepted our GitHub invitation to that repository
+
+???- question "Why is the Zoom link in a private GitHub repository?"
+
+    Because this ensures that every learner has a GitHub account,
+    which is needed for the course.
+    This way, we do not need to use teaching time to help
+    learners that have not prepared.
+    See [this GitHub issue](https://github.com/UPPMAX/programming_formalisms/issues/224).
+
+???- question "I cannot see the Zoom link. What do I do?"
+
+    Send us your GitHub username, so that we can invite you.
+
 ## Do I really need a good Zoom setup?
 
 Yes.

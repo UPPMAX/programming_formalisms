@@ -16,7 +16,12 @@
     the prerequisites listed at <https://uppmax.github.io/programming_formalisms/prereqs/>.
     It is likely you do.
 
-    You will receive a link to the course's Zoom room one day before the course starts.
+    The link to the course's Zoom room can be found
+    in a private GitHub repository at <https://github.com/programming-formalisms/zoom_url>.
+    To see it, you need a GitHub account (one of the prerequisites)
+    and have accepted our GitHub invitation to this repository.
+    If you have not received an invitation yet,
+    please reply to this email with your GitHub username.
 
     Never hesitate to contact us at **[Email]**.
 

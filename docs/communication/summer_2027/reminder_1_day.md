@@ -18,7 +18,10 @@
 
     See you there, in the course's Zoom room at:
 
-    **`[Zoom link here]`**
+    <https://github.com/programming-formalisms/zoom_url>
+
+    This is a private GitHub repository:
+    log in to GitHub and accept our GitHub invitation to see it.
 
     Never hesitate to contact us at **`[Email]`**.
 

@@ -5,7 +5,7 @@
 Email text                                |When                     |What should be in the email                                     |Goal of email
 ------------------------------------------|-------------------------|----------------------------------------------------------------|----------------------------------------------------------------------
 [Email text](registration_confirmation.md)|Short after registration |Confirmation, event value, date/time in local zone, calendar add|Early contact closes the commitment gap `[Abdolrasulnia et al., 2004]`
-[Email text](reminder_1_week.md)          |1 week before session    |Simple reminder to prepare                                      |Learners need to be prepared
+[Email text](reminder_1_week.md)          |1 week before session    |Simple reminder to prepare, where to find the Zoom link         |Learners need to be prepared
 [Email text](reminder_1_day.md)           |1 day before session     |Simple reminder with link and clear message what to do          |Most webinar users prefer this timing  `[Almuzian et al, 2022]`
 [Email text](reminder_1_hour.md)          |1 hour before session    |Very short reminder with join link                              |Many users want a last-minute prompt  `[Almuzian et al, 2022]`
 
