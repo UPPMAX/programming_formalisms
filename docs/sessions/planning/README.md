@@ -29,6 +29,13 @@ as it determines what 'success' means.
 
 The requirements phase is consistently ranked as the most important stage of the software development lifecycle, because it establishes the contract between users and developers and determines whether every later phase succeeds or fails
 
+The requirements are most often written down in
+natural language `[Franch et al., 2023]`.
+That same study did some review of its
+own and concluded that the most often
+observed problems are ambiguity,
+incompleteness and inconsistency.
+HIERO
 
 ## References
 
@@ -41,6 +48,38 @@ The requirements phase is consistently ranked as the most important stage of the
 
     > The Requirement Engineering (RE) is the most important phase
     > of the software development life cycle (SDLC).
+
+- `[Franch et al., 2023]` Franch, X., Palomares, C., Quer, C., Chatzipetrou, P., & Gorschek, T. (2023). The state-of-practice in requirements specification: an extended interview study at 12 companies. Requirements Engineering, 28, 377-409. https://doi.org/10.1007/s00766-023-00399-7
+
+???- question "Summary of `[Franch et al., 2023]`"
+
+    This paper collected the practices used in companies.
+
+    Natural language is by far the most common form in which
+    requirements are written. Company-specific template
+    are second.
+
+    <!-- markdownlint-disable MD013 --><!-- Badges cannot be split up over lines, hence will break 80 characters per line -->
+
+    Challenge              |[22]| [8]|[32]|[6] |[38]|[18]|[17]|[4] |[21]|[1] |[2]|[39]|This study
+    -----------------------|----|----|----|----|----|----|----|----|----|----|---|----|----------
+    Ambiguity              |    |    |    |    |    |    |    |  X |    |  X |   |  X |  X
+    Incompleteness         |  X |  X |    |  X |    | X  |  X |    |    |  X |   |  X |  X
+    Inconsistency          |    |    |    |  X |    |    |    |    |    |  X |   |  X |  X
+    Lack of verifiability  |    |    |    |    |    |    |    |    |    |    |  X|    |  X
+    Lack of traceability   |    |    |  X |    |    |    |    |  X |  X |  X |   |    |  X
+    Level of detail        |    |    |    |    |    |    |    |    |    |    |   |    |  X
+    Requirements reuse     |    |    |    |    |    |    |    |    |    |    |   |    |  X
+    Short-term vision      |    |    |    |    |    |    |    |    |    |    |   |    |  X
+    Team spreading         |    |    |    |    |    |    |    |    |    |    |   |    |  X
+
+    <!-- markdownlint-enable MD013 -->
+
+    
+    That same study did some review of its
+    own and concluded that the most often
+    observed problems are ambiguity,
+    incompleteness and inconsistency.
 
 - `[Hofmann and Lehner, 2001]` Hofmann, Hubert F., and Franz Lehner.
   "Requirements engineering as a success factor in software projects."
