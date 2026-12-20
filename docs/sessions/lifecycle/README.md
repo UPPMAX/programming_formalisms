@@ -247,3 +247,81 @@ demands on the team. What are these?
   "Good enough practices in scientific computing."
   PLoS computational biology 13.6 (2017): e1005510.
   [Paper homepage](https://doi.org/10.1371/journal.pcbi.1005510)
+
+
+<!-- New SDLC with AI
+
+# **AI-SDLC** denotes the **AI-integrated software development lifecycle**: AI embedded across every phase from requirements to maintenance.
+
+The AI Software Development Lifecycle (AI-SDLC) is a framework in which AI capabilities are built into each phase of software development rather than bolted on afterward. Traditional SDLC models typically add AI functionality after the fact, producing workflow inefficiencies and performance bottlenecks during testing (Arshad et al., 2025). The proposed remedy is a holistic framework embedding AI and optimization strategies throughout requirements gathering, development, testing, and maintenance, so these become hybrid rather than AI-versus-traditional processes (Arshad et al., 2025).
+
+## Competing Lifecycle Models
+
+Several distinct architectures have been proposed, differing in phase structure and in how much autonomy is delegated to AI.
+
+| Model | Structure | Distinguishing Feature |
+|---|---|---|
+| **CDAC AI Life Cycle** | 3 phases, 17–19 stages | Design/Develop/Deploy; ethics and governance built in (De Silva & Alahakoon, 2022) |
+| **AI-SDLC (AI-Optimized)** | 6 phases | AI Engineers and Code Optimizers as new roles (Arshad et al., 2025) |
+| **V-Bounce** | Adapted V-model | Humans shift to validators; AI as implementation engine (Hymel, 2024) |
+| **Agentic SDLC (A-SDLC)** | Six-layer reference architecture | Central Orchestrator coordinating specialized agents (Bhati, 2026; Saha & Patra, 2026) |
+| **Lean Spec-Driven AI-SDLC** | 6 phases (Bootstrap→Deploy) | Repository-local AGENTS.md guidance for coding agents (Martin & Schwander, 2026) |
+
+**Figure 1:** Proposed AI-SDLC frameworks and their structural differences
+
+The CDAC life cycle spans three phases and 17 constituent stages from conception to production, addressing the gap left by approaches adapted rather than designed for AI (De Silva & Alahakoon, 2022). The AI-Optimized SDLC instead retains six conventional phases but tailors each to optimization and AI tool utilization, with iterative feedback loops (Arshad et al., 2025). The V-Bounce model reduces time in implementation phases and shifts emphasis toward requirements gathering, architecture design, and continuous validation (Hymel, 2024). The lean spec-driven variant combines TDD, the testing pyramid, Clean Architecture, CI/CD, and Kanban within a deliberately minimal six-phase structure (Martin & Schwander, 2026).
+
+## Phase-by-Phase AI Applications
+
+AI contributes across the full lifecycle. In planning, machine learning models have transformed software effort estimation, enabling more precise forecasts and better resource management (Durrani et al., 2024), while AI-powered project management tools predict bottlenecks and resource constraints early (Hymel, 2024). In requirements, NLP automates requirements gathering and prioritization (Abbas et al., 2025), and sentiment analysis aligned with urgency helped one e-commerce company identify checkout optimization as its top priority (Abbas et al., 2025). In design, AI analyzes user interaction data to suggest improvements bridging user research and implementation (Hymel, 2024), and AI-powered tools automate architectural design and UI development (Durrani et al., 2024).
+
+In development, developers using GitHub Copilot completed coding tasks roughly 55% faster with higher first-attempt test success (Alenezi & Akour, 2025), and AI reviews and optimizes code for performance and security in real time (Hymel, 2024). In testing, AI generates test cases from software configuration and predicts likely defects from prior bug data and code patterns (Abbas et al., 2025), with AI-driven automation simulating scenarios and reducing the need for a separate QA stage (Hymel, 2024). In maintenance, AI predicts and prevents failures by analyzing usage patterns and performance metrics (Hymel, 2024), and automated refactoring tools such as IntelliCode and DeepCode reduce technical debt (Abbas et al., 2025).
+
+## Reported Outcomes and Adoption
+
+A survey of 250 practitioners found 68% used AI tools in at least one SDLC phase, most commonly coding and debugging (Alenezi & Akour, 2025). AWS's AI-DLC methodology, based on over 100 customer experiments, reports 10–15x productivity gains, 40–60% improvement in development velocity, and 40–60% reduction in defects (Addla, 2026). Agentic systems show a rise from 1.96% to 78.4% on SWE-bench Verified between October 2023 and April 2026, with 13.6%–55.8% time savings across controlled studies (Bhati, 2026). AI-driven optimization has demonstrated increased development speed, improved code quality, and proactive issue identification (Goel et al., 2024), and AI tools save human developers effort, time, and cost at every lifecycle stage (Barenkamp et al., 2020).
+
+## Risks and Open Problems
+
+The evidence is consistent that AI should augment rather than replace human judgment (Burte, 2025). Agent-generated code that appears functionally correct may still contain vulnerabilities difficult to detect without systematic validation (Martin & Schwander, 2026), and concerns include reliability of AI-generated code, security vulnerabilities, and bias propagation from training data (Guimarães & Nascimento, 2025; Jedhe, 2026). Complex models making decisions without clear explanations—the black-box problem—restrict trust and adoption (Arora et al., 2025), and XAI research is skewed, with 68% focused on maintenance versus 8% on management and requirements (Arora et al., 2025). Integration across the entire lifecycle remains lacking even where individual-phase AI use is common (Durrani et al., 2024), and five open problems—evaluation, governance, technical debt, skill redistribution, and the economics of attention—will determine whether the agentic transition is net-positive (Bhati, 2026).
+
+In short, the AI Software Development Lifecycle refers to frameworks that embed AI across all development phases—with several competing models, documented productivity and quality gains, and unresolved concerns around validation, explainability, and governance.
+ 
+_These search results were found and analyzed using Consensus, an AI-powered search engine for research. Try it at https://consensus.app. © 2026 Consensus NLP, Inc. Personal, non-commercial use only; redistribution requires copyright holders’ consent._
+ 
+## References
+ 
+Abbas, T., Rathore, S. A., Turki, A., Khan, S., Alghushairy, O., & Daud, A. Y. (2025). Enhancing Software Engineering With AI: Innovations, Challenges, and Future Directions. *IET Software, 2025*, 5691460. https://doi.org/10.1049/sfw2/5691460
+ 
+Addla, N. (2026). AI-Driven Development Lifecycle (AI-DLC): Reimagining Software Engineering for the AI Era. *International Journal of Artificial Intelligence Data Science and Machine Learning, 7*, 266-270. https://doi.org/10.63282/3050-9262.ijaidsml-v7i1p145
+ 
+Alenezi, M., & Akour, M. A. (2025). AI-Driven Innovations in Software Engineering: A Review of Current Practices and Future Directions. *Applied Sciences, 15*, 1344. https://doi.org/10.3390/app15031344
+ 
+Arora, L., Girija, S. S., Kapoor, S., Raj, A., Pradhan, D., & Shetgaonkar, A. (2025). Explainable Artificial Intelligence Techniques for Software Development Lifecycle: A Phase-specific Survey. *IEEE Annual International Computer Software and Applications Conference (COMPSAC)*, 2281-2288. https://doi.org/10.1109/compsac65507.2025.00321
+ 
+Arshad, N., Butt, T. A., & Iqbal, M. (2025). A Comprehensive Framework for Intelligent, Scalable, and Performance-Optimized Software Development. *IEEE Access, 13*, 74062-74077. https://doi.org/10.1109/access.2025.3564139
+ 
+Barenkamp, M., Rebstadt, J., & Thomas, O. (2020). Applications of AI in classical software engineering. *AI Perspectives, 2*, 1. https://doi.org/10.1186/s42467-020-00005-4
+ 
+Bhati, H. (2026). Agentic AI in the Software Development Lifecycle: Architecture, Empirical Evidence, and the Reshaping of Software Engineering. *arXiv, abs/2604.26275*. https://doi.org/10.48550/arxiv.2604.26275
+ 
+Burte, S. (2025). AI-Powered Software Development Life Cycle: From Requirements to Maintenance. *AI Systems Engineering, 1*, 1-8. https://doi.org/10.64229/ykh1jf83
+ 
+De Silva, D., & Alahakoon, D. (2022). An artificial intelligence life cycle: From conception to production. *Patterns, 3*, 100489-100489. https://doi.org/10.1016/j.patter.2022.100489
+ 
+Durrani, U. K., Akpınar, M., Adak, M. F., Kabakuş, A. T., Öztürk, M. M., & Saleh, M. (2024). A Decade of Progress: A Systematic Literature Review on the Integration of AI in Software Engineering Phases and Activities (2013-2023). *IEEE Access, 12*, 171185-171204. https://doi.org/10.1109/access.2024.3488904
+ 
+Goel, P. K., Komal, K., & Vashishth, N. (2024). AI-Driven Software Development Lifecycle Optimization. *Advances in systems analysis, software engineering, and high performance computing book series*, 70-86. https://doi.org/10.4018/979-8-3693-3502-4.ch005
+ 
+Guimarães, E. T., & Nascimento, N. M. D. (2025). AI in the Software Development Lifecycle: Insights and Open Research Questions. *ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)*, 1353-1357. https://doi.org/10.1145/3696630.3730538
+ 
+Hymel, C. (2024). The AI-Native Software Development Lifecycle: A Theoretical and Practical New Methodology. *arXiv, abs/2408.03416*. https://doi.org/10.48550/arxiv.2408.03416
+ 
+Jedhe, S. S. (2026). Uses of Artificial Intelligence in Software Engineering Life Cycle. *Zenodo (CERN European Organization for Nuclear Research)*. https://doi.org/10.5281/zenodo.19914584
+ 
+Martin, A., & Schwander, S. (2026). A Lean and Spec-Driven AI-Assisted Software Development Lifecycle for Applied AI Education: The AI-SDLC Approach. *arXiv, abs/2609.24348*. https://doi.org/10.48550/arxiv.2609.24348
+ 
+Saha, A. N., & Patra, D. (2026). AI-First Software Development Lifecycle: An Agent-Driven Framework for Autonomous Planning, Coding, Testing, and Deployment. *Zenodo (CERN European Organization for Nuclear Research)*. https://doi.org/10.5281/zenodo.19506963
+ 
+
+-->
